@@ -1,0 +1,66 @@
+[  
+    {  
+        "id": 1,  
+        "title": "Vintage Leica M3 Camera",  
+        "description": "A rare vintage camera from the 1960s in excellent condition.",  
+        "currentBidPrice": "$2000",  
+        "timeLeft": "2 Dayas left",  
+        "bidCount": 12,  
+        "image": "https://i.ibb.co.com/8DHRw6ys/Bid1-min.png"  
+    },  
+    {  
+        "id": 2,  
+        "title": "1965 Gibson SG Standard Electric Guitar",  
+        "description": "An exquisite antique guitar with rich sound and beautiful craftsmanship.",  
+        "currentBidPrice": "$2800",  
+        "timeLeft": "1 Days left",  
+        "bidCount": 5,  
+        "image": "https://i.ibb.co.com/PvPRqzHY/Bid2-min.png"  
+    },  
+    {  
+        "id": 3,  
+        "title": "Original Apple Macintosh 128K (1984)",  
+        "description": "A vintage Original Apple Macintosh 128K, featuring its iconic design and classic operating system. A must-have for collectors and tech enthusiasts.",  
+        "currentBidPrice": "$3500",  
+        "timeLeft": "1 Days left",  
+        "bidCount": 20,  
+        "image": "https://i.ibb.co.com/7NrpjShC/Bid3-min.png"  
+    }, 
+  {  
+        "id": 4,  
+        "title": "Rolex Submariner 16610",  
+        "description": "A classic Rolex Submariner 16610, featuring a stainless steel case, black dial, and ceramic bezel. This timepiece is known for its durability and timeless style, perfect for both diving and everyday wear.",  
+        "currentBidPrice": "$2850",  
+        "timeLeft": "1 Days left",  
+        "bidCount": 20,  
+        "image": "https://i.ibb.co.com/Q3fyv0zg/Bid4-min.png"  
+    },
+  {  
+        "id": 5,  
+        "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",  
+        "description": "An exquisite first edition copy of 'The Great Gatsby', featuring the original dust jacket. This classic novel is a staple of American literature, capturing the essence of the Jazz Age with its timeless themes of love, ambition, and the American Dream.",  
+        "currentBidPrice": "$1900",  
+        "timeLeft": "4 Days left",  
+        "bidCount": 20,  
+        "image": "https://i.ibb.co.com/7JVL2kVD/Bid6-min.png"  
+    }, 
+  {  
+        "id": 6,  
+        "title": "Mid-Century Modern Eames Lounge Chair",  
+        "description": "A limited edition collectible toy from the popular series.",  
+        "currentBidPrice": "$1000",  
+        "timeLeft": "1 Days left",  
+        "bidCount": 20,  
+        "image": "https://i.ibb.co.com/ZpB0vLrW/Bid5-min.png"  
+    }, 
+  {  
+        "id": 7,  
+        "title": "Banksy Original Screen Print",  
+        "description": "An authentic original screen print by Banksy, capturing the artist's striking style and poignant social commentary. A must-have for art collectors.",  
+        "currentBidPrice": "$2800",  
+        "timeLeft": "4 Days left",  
+        "bidCount": 20,  
+        "image": "https://i.ibb.co.com/LXXmrwKX/Bid7-min.png"  
+    } 
+  
+]  

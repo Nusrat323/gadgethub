@@ -1,0 +1,16 @@
+
+.banner-container {
+    background-image: url('../../assets/Banner-min.jpg');
+    background-size: cover; 
+    height: 650px;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-top: 4px solid #e7f343ed;    
+    padding: 5rem 0;
+   
+    
+  }
+
+  
+  
+  
